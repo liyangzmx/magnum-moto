@@ -1,4 +1,8 @@
 .superpowers/
+.worktrees/
 build/
 dist/
+assets-toy-car-kit.zip
+.claude/
+imgui.ini
 .DS_Store

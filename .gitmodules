@@ -1,0 +1,20 @@
+[submodule "third_party/corrade"]
+	path = third_party/corrade
+	url = https://github.com/mosra/corrade.git
+	shallow = true
+[submodule "third_party/magnum"]
+	path = third_party/magnum
+	url = https://github.com/mosra/magnum.git
+	shallow = true
+[submodule "third_party/magnum-integration"]
+	path = third_party/magnum-integration
+	url = https://github.com/mosra/magnum-integration.git
+	shallow = true
+[submodule "third_party/magnum-plugins"]
+	path = third_party/magnum-plugins
+	url = https://github.com/mosra/magnum-plugins.git
+	shallow = true
+[submodule "third_party/imgui"]
+	path = third_party/imgui
+	url = https://github.com/ocornut/imgui.git
+	shallow = true
